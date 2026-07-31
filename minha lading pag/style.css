@@ -1,0 +1,208 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #ff0000;
+}
+
+/* Container centralizado */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background: #32829173;
+    color: rgb(255, 0, 0);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+nav a {
+    color: rgb(216, 1, 1);
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ff0000;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+    color: rgb(255, 0, 0);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+/* Botão */
+.botao {
+    display: inline-block;
+    background: #ff0000;
+    color: rgba(66, 167, 162, 0.596);
+    padding: 14px 32px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.botao:hover {
+    background: #ff0000;
+}
+
+/* Benefícios */
+.beneficios {
+    padding: 80px 0;
+    background: #319a9e75;
+}
+
+.beneficios h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #1a1a2e;
+}
+
+/* Como funciona */
+.como-funciona {
+    padding: 80px 0;
+}
+
+.como-funciona h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.como-funciona ol {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+
+.como-funciona li {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Contato */
+.contato {
+    background: #2b909465;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contato h2 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.contato form {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.contato input {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 6px;
+    width: 280px;
+    font-size: 1rem;
+}
+
+/* Rodapé */
+.rodape {
+    background: #ffffff;
+    color: #aaa;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .cabecalho .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .contato form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contato input {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
